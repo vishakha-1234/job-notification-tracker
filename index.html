@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Job Notification App – Design System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles/design-system.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <main class="app-shell__inner">
+        <!-- Top Bar -->
+        <header class="top-bar">
+          <div class="top-bar__left">Job Notification App</div>
+          <div class="top-bar__center">
+            <div class="progress-indicator">
+              <span class="progress-indicator__label">Step</span>
+              <span class="progress-indicator__value">1 / 4</span>
+            </div>
+          </div>
+          <div class="top-bar__right">
+            <span class="badge badge--neutral">Not Started</span>
+          </div>
+        </header>
+
+        <!-- Context Header -->
+        <section class="context-header">
+          <h1 class="context-header__title">Define how notifications should work.</h1>
+          <p class="context-header__subtitle text-max-width">
+            Use this step to clarify what “a useful job notification” means for your product,
+            in language that can be built and tested.
+          </p>
+        </section>
+
+        <!-- Workspace -->
+        <section class="workspace">
+          <!-- Primary Workspace (70%) -->
+          <div class="workspace__primary">
+            <article class="card">
+              <header class="card__header">
+                <h2 class="card__title">Working surface</h2>
+                <p class="card__subtitle">
+                  Keep this area focused on a single decision at a time. Avoid crowding it with
+                  unrelated controls.
+                </p>
+              </header>
+              <div class="card__body">
+                <div class="field">
+                  <label class="field__label" for="primary-goal">Primary outcome</label>
+                  <p class="field__hint">
+                    Describe the concrete outcome a user should get from this notification flow.
+                  </p>
+                  <textarea
+                    id="primary-goal"
+                    class="textarea"
+                    placeholder="Example: Help candidates respond to shortlisted roles within 24 hours without missing important details."
+                  ></textarea>
+                </div>
+
+                <div class="field">
+                  <label class="field__label" for="guardrails">Guardrails</label>
+                  <p class="field__hint">
+                    Note any constraints that should always be respected (frequency limits, channels,
+                    tone).
+                  </p>
+                  <textarea
+                    id="guardrails"
+                    class="textarea"
+                    placeholder="Example: Never send more than one notification per role per day. Always include an easy way to pause or adjust preferences."
+                  ></textarea>
+                </div>
+
+                <div class="state-message state-message--empty">
+                  <p class="state-message__title">Nothing configured yet.</p>
+                  <p class="state-message__body">
+                    Start by capturing the outcome and guardrails above. This gives engineers and
+                    designers a shared source of truth before any tickets are created.
+                  </p>
+                </div>
+
+                <div class="btn-row">
+                  <button class="btn btn-primary" type="button">Save step</button>
+                  <button class="btn btn-secondary" type="button">Skip for now</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card--tight">
+              <div class="stack-sm">
+                <p class="text-small text-muted">
+                  Error example (for reference only – not wired to logic).
+                </p>
+                <div class="state-message state-message--error">
+                  <p class="state-message__title">We couldn’t save this step yet.</p>
+                  <p class="state-message__body">
+                    The outcome field is still empty. Add at least one sentence that explains what a
+                    successful notification should achieve, then try saving again.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Secondary Panel (30%) -->
+          <aside class="workspace__secondary">
+            <article class="card">
+              <header class="card__header">
+                <h2 class="card__title">How to use this step</h2>
+                <p class="card__subtitle">
+                  Keep this panel for context and guidance. It should help someone complete the
+                  workspace without needing a separate doc.
+                </p>
+              </header>
+              <div class="card__body">
+                <div class="stack-md">
+                  <p class="text-small text-muted">
+                    Explain the purpose of the step in one or two calm sentences. Avoid hype; be
+                    precise and concrete.
+                  </p>
+
+                  <section class="prompt-box">
+                    <header class="prompt-box__header">
+                      <h3 class="prompt-box__title">Copyable prompt</h3>
+                      <button class="btn btn-secondary text-small" type="button">Copy</button>
+                    </header>
+                    <pre class="prompt-box__body">
+Describe the notification experience for this product in one paragraph.
+Focus on what users get, how often they hear from us, and any hard
+rules that must never be broken.</pre
+                    >
+                  </section>
+
+                  <div class="btn-row">
+                    <button class="btn btn-secondary" type="button">View examples</button>
+                    <button class="btn btn-secondary" type="button">Download template</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card card--tight">
+              <div class="stack-sm">
+                <p class="text-small text-muted">State example</p>
+                <div class="state-message state-message--success">
+                  <p class="state-message__title">This step is ready to ship.</p>
+                  <p class="state-message__body">
+                    The outcome is specific, guardrails are clear, and there is enough context for a
+                    small team to implement without guessing.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </aside>
+        </section>
+
+        <!-- Proof Footer -->
+        <footer class="proof-footer">
+          <p class="proof-footer__title">Proof of work</p>
+          <div class="proof-footer__checklist">
+            <div class="proof-footer__item">
+              <span class="proof-footer__box" aria-hidden="true"></span>
+              <span>UI Built</span>
+            </div>
+            <div class="proof-footer__item">
+              <span class="proof-footer__box" aria-hidden="true"></span>
+              <span>Logic Working</span>
+            </div>
+            <div class="proof-footer__item">
+              <span class="proof-footer__box" aria-hidden="true"></span>
+              <span>Test Passed</span>
+            </div>
+            <div class="proof-footer__item">
+              <span class="proof-footer__box" aria-hidden="true"></span>
+              <span>Deployed</span>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
+
